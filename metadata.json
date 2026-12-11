@@ -1,0 +1,6 @@
+{
+  "name": "RedCore Boost",
+  "description": "RedMagic-inspired game booster featuring floating tactical HUD windows, live hardware telemetry, crosshair overlay, and per-game performance profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

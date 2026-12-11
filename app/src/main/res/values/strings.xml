@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">RedCore Boost</string>
+    <string name="subtitle_red_core">RED CORE X1 ENGINE</string>
+    <string name="nav_command_deck">Console</string>
+    <string name="nav_floating_studio">Float HUD</string>
+    <string name="nav_game_library">Games</string>
+    <string name="nav_plugins">Plugins</string>
+    <string name="action_turbo_boost">ENGAGE TURBO BOOST</string>
+    <string name="action_boosting">OPTIMIZING CORES…</string>
+    <string name="action_launch_overlay">LAUNCH FLOATING HUD</string>
+    <string name="action_stop_overlay">STOP FLOATING HUD</string>
+    <string name="action_grant_overlay">GRANT OVERLAY ACCESS</string>
+    <string name="overlay_channel_name">RedCore Floating HUD</string>
+    <string name="overlay_channel_desc">Keeps the RedMagic-style floating game booster HUD active over games.</string>
+    <string name="overlay_notification_title">RedCore Floating HUD Active</string>
+    <string name="overlay_notification_text">Tap the floating RedCore pill anytime to adjust performance, crosshair, or telemetry.</string>
+</resources>
